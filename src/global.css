@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Rhodium+Libre:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Antic:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ramabhadra:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sansation:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@600&display=swap");
+body {
+  margin: 0;
+  line-height: normal;
+}
+:root {
+  /* fonts */
+  --font-rhodium-libre: "Rhodium Libre";
+  --font-inter: Inter;
+  --font-sansation: Sansation;
+  --font-ramabhadra: Ramabhadra;
+  --font-roboto-flex: "Roboto Flex";
+  --font-antic: Antic;
+
+  /* font sizes */
+  --font-size-xl: 20px;
+  --font-size-base: 16px;
+  --font-size-29xl: 48px;
+  --font-size-19xl: 38px;
+  --font-size-10xl: 29px;
+  --font-size-27xl-7: 46.7px;
+  --font-size-21xl-5: 40.5px;
+  --font-size-5xl: 24px;
+  --font-size-13xl: 32px;
+  --font-size-9xl: 28px;
+  --font-size-18xl: 37px;
+  --font-size-lg: 18px;
+
+  /* Colors */
+  --color-black: #000;
+  --color-gainsboro-100: #e6e6e6;
+  --color-gainsboro: #d9d9d9;
+  --color-dimgray-100: #54575c;
+  --color-dimgray-200: rgba(106, 96, 107, 0.3);
+  --color-dimgray-300: rgba(106, 96, 107, 0.39);
+  --color-white: #fff;
+  --color-darkorchid: #9653e1;
+  --color-mediumslateblue: #b06efa;
+  --color-gray-100: #fefefe;
+  --color-gray-200: #29252a;
+  --color-gray-300: rgba(255, 255, 255, 0.1);
+  --color-lightgray: #cbd0dc;
+  --color-silver: #b3b8c2;
+  --color-darkgray: #a9acb4;
+
+  /* Gaps */
+  --gap-31xl: 50px;
+  --gap-26xl: 45px;
+  --gap-0: 0px;
+  --gap-57xl: 76px;
+  --gap-6xl: 25px;
+  --gap-xl: 20px;
+  --gap-29xl: 48px;
+  --gap-base-6: 15.6px;
+  --gap-55xl-8: 74.8px;
+  --gap-4xl-4: 23.4px;
+  --gap-92xl: 111px;
+  --gap-13xl: 32px;
+  --gap-8xs: 5px;
+
+  /* Paddings */
+  --padding-xl: 20px;
+  --padding-51xl: 70px;
+  --padding-42xl: 61px;
+  --padding-26xl: 45px;
+  --padding-11xl: 30px;
+  --padding-16xl: 35px;
+  --padding-10xl: 29px;
+  --padding-9xs: 4px;
+  --padding-10xs: 3px;
+  --padding-31xl: 50px;
+  --padding-8xs: 5px;
+  --padding-5xl: 24px;
+  --padding-4xl: 23px;
+  --padding-5xl-9: 24.9px;
+  --padding-22xl: 41px;
+  --padding-19xl: 38px;
+  --padding-xs: 12px;
+  --padding-6xl: 25px;
+  --padding-60xl: 79px;
+  --padding-86xl: 105px;
+  --padding-32xl: 51px;
+  --padding-33xl: 52px;
+  --padding-192xl: 211px;
+  --padding-118xl: 137px;
+
+  /* Border radiuses */
+  --br-6xl: 25px;
+  --br-15xl: 34px;
+  --br-21xl-5: 40.5px;
+  --br-5xl-9: 24.9px;
+  --br-5xs: 8px;
+}

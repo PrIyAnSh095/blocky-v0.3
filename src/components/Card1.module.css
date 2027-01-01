@@ -1,0 +1,221 @@
+.image8Icon,
+.product {
+  border-radius: var(--br-6xl);
+  max-width: 100%;
+}
+.image8Icon {
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.product {
+  height: 351px;
+  width: 417px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 417px;
+}
+.features {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.aeneanCommodoLigula {
+  margin: 0;
+  align-self: stretch;
+  height: 193px;
+  position: relative;
+  font-size: var(--font-size-xl);
+  white-space: pre-wrap;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.pricing,
+.productInfoFrame {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.pricing {
+  flex: 1;
+  flex-direction: column;
+  gap: 76px 0;
+  min-width: 405px;
+}
+.productInfoFrame {
+  align-self: stretch;
+  flex-direction: row;
+  gap: 0 53px;
+}
+.features1 {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.aeneanCommodoLigula1 {
+  margin: 0;
+  align-self: stretch;
+  height: 193px;
+  position: relative;
+  font-size: var(--font-size-xl);
+  white-space: pre-wrap;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.contact {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 76px 0;
+  min-width: 405px;
+  max-width: 100%;
+}
+.image9Icon {
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  border-radius: var(--br-6xl);
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+  object-fit: cover;
+}
+.imageFrame {
+  height: 351px;
+  width: 410px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 410px;
+  max-width: 100%;
+}
+.navLinks,
+.productInfoFrame1 {
+  display: flex;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.productInfoFrame1 {
+  align-self: stretch;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0 var(--padding-9xs) 0 var(--padding-10xs);
+  gap: 0 53px;
+}
+.navLinks {
+  width: 1233px;
+  border-radius: var(--br-6xl);
+  background-color: var(--color-dimgray-200);
+  overflow: hidden;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--padding-51xl);
+  mix-blend-mode: difference;
+  text-align: left;
+  font-size: var(--font-size-29xl);
+  color: var(--color-white);
+  font-family: var(--font-rhodium-libre);
+}
+@media screen and (max-width: 1325px) {
+  .navLinks {
+    padding-left: var(--padding-16xl);
+    padding-right: var(--padding-16xl);
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+  }
+}
+@media screen and (max-width: 1125px) {
+  .image8Icon {
+    align-self: stretch;
+    width: auto;
+  }
+  .product {
+    flex: 1;
+  }
+  .productInfoFrame {
+    flex-wrap: wrap;
+  }
+  .image9Icon {
+    align-self: stretch;
+    width: auto;
+  }
+  .imageFrame {
+    flex: 1;
+  }
+  .productInfoFrame1 {
+    flex-wrap: wrap;
+  }
+  .navLinks {
+    padding-top: var(--padding-26xl);
+    padding-bottom: var(--padding-26xl);
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 800px) {
+  .product {
+    min-width: 100%;
+  }
+  .features {
+    font-size: var(--font-size-19xl);
+  }
+  .pricing {
+    gap: 76px 0;
+    min-width: 100%;
+  }
+  .productInfoFrame {
+    gap: 0 53px;
+  }
+  .features1 {
+    font-size: var(--font-size-19xl);
+  }
+  .contact {
+    gap: 76px 0;
+  }
+  .contact,
+  .imageFrame {
+    min-width: 100%;
+  }
+  .productInfoFrame1 {
+    gap: 0 53px;
+  }
+}
+@media screen and (max-width: 450px) {
+  .features {
+    font-size: var(--font-size-10xl);
+  }
+  .aeneanCommodoLigula {
+    font-size: var(--font-size-base);
+  }
+  .pricing {
+    gap: 76px 0;
+  }
+  .features1 {
+    font-size: var(--font-size-10xl);
+  }
+  .aeneanCommodoLigula1 {
+    font-size: var(--font-size-base);
+  }
+  .contact {
+    gap: 76px 0;
+  }
+  .navLinks {
+    padding-top: var(--padding-10xl);
+    padding-bottom: var(--padding-10xl);
+    box-sizing: border-box;
+  }
+}

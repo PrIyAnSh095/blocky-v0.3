@@ -1,0 +1,53 @@
+.uploadDocument {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  cursor: pointer;
+}
+.secondaryFrames {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--padding-xl);
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.landingPage,
+.uploadDocumentLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.uploadDocumentLabel {
+  align-self: stretch;
+  height: 878px;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--font-size-29xl);
+  color: var(--color-white);
+  font-family: var(--font-rhodium-libre);
+}
+.landingPage {
+  width: 100%;
+  position: relative;
+  background-color: var(--color-black);
+  overflow: hidden;
+  justify-content: flex-start;
+  letter-spacing: normal;
+}
+@media screen and (max-width: 750px) {
+  .uploadDocument {
+    font-size: var(--font-size-19xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .uploadDocument {
+    font-size: var(--font-size-10xl);
+  }
+}

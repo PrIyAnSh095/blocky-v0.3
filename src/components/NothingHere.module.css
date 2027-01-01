@@ -1,0 +1,75 @@
+.anyDocumentYet,
+.oopsYou {
+  margin: 0;
+}
+.oopsYouContainer {
+  margin: 0;
+  position: relative;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.ellipseDecoratorChild,
+.ellipseDecoratorItem {
+  height: 14px;
+  width: 15px;
+  position: relative;
+}
+.ellipseDecoratorInner {
+  height: 19.5px;
+  width: 53px;
+  position: relative;
+}
+.ellipseDecorator {
+  align-self: stretch;
+  height: 39px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px 17px;
+}
+.ellipseDecoratorWrapper {
+  width: 53px;
+  margin: 0 !important;
+  position: absolute;
+  top: 307px;
+  left: 881px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 1;
+}
+.oopsYouDoNotHaveUploadeParent {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--padding-192xl) var(--padding-xl);
+  position: relative;
+  gap: 0 10px;
+  text-align: left;
+  font-size: var(--font-size-29xl);
+  color: var(--color-white);
+  font-family: var(--font-rhodium-libre);
+}
+@media screen and (max-width: 750px) {
+  .oopsYouContainer {
+    font-size: var(--font-size-19xl);
+  }
+}
+@media screen and (max-width: 675px) {
+  .oopsYouDoNotHaveUploadeParent {
+    padding-top: var(--padding-118xl);
+    padding-bottom: var(--padding-118xl);
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 450px) {
+  .oopsYouContainer {
+    font-size: var(--font-size-10xl);
+  }
+}

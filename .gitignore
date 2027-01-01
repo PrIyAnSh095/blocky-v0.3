@@ -1,0 +1,46 @@
+
+# Dependencies
+/node_modules
+/.venv
+__pycache__/
+*.pyc
+
+# Production
+/build
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Runtime state files
+src/metamask_address.txt
+src/ipfs.txt
+src/hash.txt
+src/uri.txt
+src/documents.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.log
+
+# Editor directories and files
+.idea
+.vscode/
+*.swp
+*.swo
+*.swn
+
+# OS-specific
+Thumbs.db
+  

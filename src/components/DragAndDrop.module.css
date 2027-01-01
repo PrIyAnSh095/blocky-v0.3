@@ -1,0 +1,113 @@
+.frameChild {
+  width: 71.6px;
+  height: 71.6px;
+  position: relative;
+}
+.chooseAFile,
+.jpegPngPdf {
+  margin: 0;
+  position: relative;
+  font-weight: 500;
+  font-family: inherit;
+}
+.chooseAFile {
+  font-size: inherit;
+}
+.jpegPngPdf {
+  font-size: var(--font-size-21xl-5);
+  color: var(--color-darkgray);
+}
+.chooseAFileOrDragDropIParent,
+.frameGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+.chooseAFileOrDragDropIParent {
+  gap: 23.36px 0;
+  flex-shrink: 0;
+}
+.frameGroup {
+  width: 69.09%;
+  height: 41.12%;
+  margin: 0 !important;
+  position: absolute;
+  top: 16.58%;
+  right: 15.45%;
+  bottom: 42.3%;
+  left: 15.46%;
+  gap: 74.76px 0;
+}
+.browseFile {
+  position: relative;
+  font-size: var(--font-size-27xl-7);
+  font-weight: 500;
+  font-family: var(--font-inter);
+  color: var(--color-dimgray-100);
+  text-align: center;
+}
+.browseFileWrapper {
+  cursor: pointer;
+  border: 3.1px solid var(--color-lightgray);
+  padding: 24.92138671875px var(--padding-22xl);
+  background-color: var(--color-white);
+  height: 15.88%;
+  margin: 0 !important;
+  position: absolute;
+  width: 27.05%;
+  top: 75.88%;
+  right: 36.49%;
+  bottom: 8.24%;
+  left: 36.46%;
+  border-radius: 24.92px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+.browseFileWrapper:hover,
+.frameParent {
+  background-color: var(--color-gainsboro-100);
+  border: 3.1px solid var(--color-silver);
+  box-sizing: border-box;
+}
+.frameParent {
+  width: 98vw;
+  max-width: 1275px !important;
+  height: 527px;
+  border-radius: var(--br-21xl-5);
+  background-color: var(--color-gray-200);
+  border: 6.2px dashed var(--color-lightgray);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 15.58px 0;
+  max-width: 100%;
+  text-align: center;
+  font-size: var(--font-size-27xl-7);
+  color: var(--color-white);
+  font-family: var(--font-inter);
+}
+@media screen and (max-width: 900px) {
+  .chooseAFile {
+    font-size: var(--font-size-18xl);
+  }
+  .jpegPngPdf {
+    font-size: var(--font-size-13xl);
+  }
+}
+@media screen and (max-width: 450px) {
+  .chooseAFile {
+    font-size: var(--font-size-9xl);
+  }
+  .jpegPngPdf {
+    font-size: var(--font-size-5xl);
+  }
+}

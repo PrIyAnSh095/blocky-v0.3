@@ -1,0 +1,147 @@
+.layerX00201Icon {
+  align-self: stretch;
+  width: 64px;
+  position: relative;
+  max-height: 100%;
+  min-height: 45px;
+}
+.fullIcon {
+  width: 45px;
+  height: 45px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.crossIcon,
+.hamurger {
+  overflow: hidden;
+  display: none;
+}
+.crossIcon {
+  width: 45px;
+  height: 45px;
+  position: relative;
+  flex-shrink: 0;
+}
+.hamurger {
+  height: 90px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.home,
+.uploadDocument,
+.viewDocument {
+  position: relative;
+  cursor: pointer;
+}
+.uploadDocument,
+.viewDocument {
+  white-space: nowrap;
+}
+.homeUploadDocViewDoc {
+  gap: 0 45px;
+}
+.hamurgerParent,
+.homeUploadDocViewDoc {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+.signOut1 {
+  position: relative;
+  font-size: var(--font-size-xl);
+  font-family: var(--font-rhodium-libre);
+  color: var(--color-white);
+  text-align: center;
+}
+.layerX00201Parent,
+.signOut {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.signOut {
+  cursor: pointer;
+  border: 0;
+  padding: var(--padding-8xs) var(--padding-5xl);
+  background-color: var(--color-darkorchid);
+  border-radius: var(--br-15xl);
+  justify-content: center;
+  white-space: nowrap;
+}
+.signOut:hover {
+  background-color: var(--color-mediumslateblue);
+}
+.layerX00201Parent {
+  margin: 0;
+  width: 1230px;
+  justify-content: space-between;
+  gap: var(--gap-xl);
+  max-width: 100%;
+  text-align: left;
+  font-size: var(--font-size-xl);
+  color: var(--color-white);
+  font-family: var(--font-rhodium-libre);
+}
+.home1,
+.uploadDocument1,
+.viewDocument1 {
+  height: 34px;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+.uploadDocument1,
+.viewDocument1 {
+  white-space: nowrap;
+}
+.homeParent {
+  align-self: stretch;
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px 0;
+}
+.postNavbar,
+.postNavbarInner {
+  flex-direction: column;
+  max-width: 100%;
+}
+.postNavbarInner {
+  width: 1440px;
+  height: 175px;
+  display: none;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.postNavbar {
+  align-self: stretch;
+  background-color: var(--color-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-31xl) var(--padding-xl);
+  box-sizing: border-box;
+  gap: 25px 0;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  text-align: left;
+  font-size: var(--font-size-xl);
+  color: var(--color-white);
+  font-family: var(--font-rhodium-libre);
+}
+@media screen and (max-width: 700px) {
+  .homeUploadDocViewDoc {
+    gap: 0 45px;
+  }
+  /* .layerX00201Parent {
+    display: none;
+  } */
+}
